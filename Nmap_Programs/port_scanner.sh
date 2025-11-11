@@ -31,8 +31,40 @@ if [[ -z "${choice:-}" ]]; then
   exit 0
 fi
 
+if [[ "$choice" =~ ^[0-9]+$ ]]; then
+  idx=$((choice - 1))
 
-  echo "Cancelled. Nothing was run."
+  if (( idx < 0 || idx >= ${#list[@]} )); then
+    echo "Invalid number. Exiting."
+    exit 1
+  fi
+
+  raw="${list[$idx]}"
+
+  if [[ "$raw" == *" — "* ]]; then
+    cmd="${raw%% — *}"
+  elif [[ "$raw" == *" - "* ]]; then
+    cmd="${raw%% - *}"
+  else
+    cmd="$raw"
+  fi
+else
+  cmd="$choice"
+fi
+
+echo
+echo "Command to run:"
+echo "  $cmd"
+echo
+
+echo "Running: $cmd"
+if eval "$cmd"; then
+  echo
+  echo "Command finished with exit code: 0"
+else
+  rc=$?
+  echo
+  echo "Command failed with exit code: $rc"
 fi
 
 echo "Done."
