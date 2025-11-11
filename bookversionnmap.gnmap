@@ -1,0 +1,4 @@
+# Nmap 7.95 scan initiated Tue Nov 11 03:29:10 2025 as: /usr/lib/nmap/nmap -sV -oA bookversionnmap 192.168.32.136
+Host: 192.168.32.136 (nessus.local)	Status: Up
+Host: 192.168.32.136 (nessus.local)	Ports: 	Ignored State: closed (1000)
+# Nmap done at Tue Nov 11 03:29:11 2025 -- 1 IP address (1 host up) scanned in 0.54 seconds

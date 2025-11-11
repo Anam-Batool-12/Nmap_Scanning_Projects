@@ -1,0 +1,8 @@
+# Nmap 7.95 scan initiated Tue Nov 11 03:29:10 2025 as: /usr/lib/nmap/nmap -sV -oA bookversionnmap 192.168.32.136
+Nmap scan report for nessus.local (192.168.32.136)
+Host is up (0.000016s latency).
+All 1000 scanned ports on nessus.local (192.168.32.136) are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Tue Nov 11 03:29:11 2025 -- 1 IP address (1 host up) scanned in 0.54 seconds
